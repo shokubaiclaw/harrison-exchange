@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Player Support — Harrison Exchange</title>
+  <meta name="description" content="Contact Harrison Exchange for player support, bug reports, game feedback, or creator inquiries." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <harrison-sidebar></harrison-sidebar>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <div class="eyebrow">Player Support &amp; Studio Desk</div>
+          <h1 class="hero-title">Contact Harrison Exchange</h1>
+          <p class="hero-lead">
+            Have a bug report, gameplay suggestion, badge question, or creator inquiry? Reach our studio team directly by email or connect through our official Roblox, YouTube, and Instagram channels.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid-2">
+            <!-- Direct Studio Channels -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>DIRECT CHANNELS</span>
+                  <span class="card-badge-emerald">Verified</span>
+                </div>
+                <h2 class="card-title">Official Support &amp; Social Links</h2>
+                <p class="card-desc">
+                  For bug reports, please include your Roblox username, the experience name, your device (Desktop, Mobile, or Tablet), and what happened right before the issue.
+                </p>
+                <div class="meta-list" style="grid-template-columns: 1fr;">
+                  <div class="meta-item">
+                    <span class="meta-label">Studio Support Email</span>
+                    <span class="meta-value"><a href="mailto:exchange@harrisonarbitrage.com">exchange@harrisonarbitrage.com</a></span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Roblox Community (Group ID 1095716944)</span>
+                    <span class="meta-value"><a href="https://www.roblox.com/communities/1095716944/Harrison-Exchange#!/about" target="_blank" rel="noopener noreferrer">Harrison Exchange on Roblox &#8599;</a></span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">YouTube Channel</span>
+                    <span class="meta-value"><a href="https://www.youtube.com/@HarrisonExchange" target="_blank" rel="noopener noreferrer">@HarrisonExchange &#8599;</a></span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Instagram</span>
+                    <span class="meta-value"><a href="https://www.instagram.com/Harrison_Exchange/" target="_blank" rel="noopener noreferrer">@Harrison_Exchange &#8599;</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="btn-group">
+                <a href="mailto:exchange@harrisonarbitrage.com" class="btn btn-primary">Email Studio Support</a>
+                <a href="https://www.roblox.com/communities/1095716944/Harrison-Exchange#!/about" target="_blank" rel="noopener noreferrer" class="btn btn-silver-outline">Open Roblox Group &#8599;</a>
+              </div>
+            </article>
+
+            <!-- Interactive Static Inquiry Form -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>SUPPORT FORM</span>
+                  <span class="card-badge-gold">Direct Mailto</span>
+                </div>
+                <h2 class="card-title">Send a Support Message</h2>
+                <p class="card-desc">
+                  Fill out the details below to open a pre-formatted email straight to <strong>exchange@harrisonarbitrage.com</strong>.
+                </p>
+
+                <form id="exchange-contact-form" class="form-grid">
+                  <div class="form-group">
+                    <label for="player-name">Name or Roblox Handle</label>
+                    <input type="text" id="player-name" name="playerName" placeholder="@YourRobloxHandle" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inquiry-topic">Topic</label>
+                    <select id="inquiry-topic" name="topic">
+                      <option value="Bug Report">Bug Report</option>
+                      <option value="Game Feedback">Game Feedback</option>
+                      <option value="Community Perks & Badges">Community Perks &amp; Badges</option>
+                      <option value="Creator & Media Inquiry">Creator &amp; Media Inquiry</option>
+                      <option value="General Support">General Support</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group full-width">
+                    <label for="game-title">Experience</label>
+                    <select id="game-title" name="gameTitle">
+                      <option value="Evergreen Tree Farm Sim">Evergreen Tree Farm Sim</option>
+                      <option value="Frostbite Sniper Range">Frostbite Sniper Range</option>
+                      <option value="Santa's Workshop Tycoon">Santa's Workshop Tycoon</option>
+                      <option value="Island Towers">Island Towers</option>
+                      <option value="Harrison Exchange Community">Harrison Exchange Community</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group full-width">
+                    <label for="inquiry-message">Message</label>
+                    <textarea id="inquiry-message" name="message" placeholder="Share your device type, what you saw, or how we can help..." required></textarea>
+                  </div>
+
+                  <div class="form-group full-width">
+                    <button type="submit" class="btn btn-primary">Prepare Support Email &rarr;</button>
+                  </div>
+                </form>
+
+                <div id="contact-form-status" class="form-status" role="status" aria-live="polite"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <harrison-footer-cta></harrison-footer-cta>
+    </main>
+  </div>
+</body>
+</html>
