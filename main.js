@@ -144,7 +144,7 @@
                 '<ul class="nav-list">' +
                   '<li><a class="nav-link" href="games.html#evergreen"><span>Evergreen Tree Farm Sim</span><span class="nav-badge emerald">Live</span></a></li>' +
                   '<li><a class="nav-link" href="games.html#frostbite"><span>Frostbite Sniper Range</span><span class="nav-badge emerald">Live</span></a></li>' +
-                  '<li><a class="nav-link" href="games.html#santas-workshop"><span>Santa\'s Workshop Tycoon</span><span class="nav-badge gold">Next</span></a></li>' +
+                  '<li><a class="nav-link" href="games.html#santas-workshop"><span>Santa\'s Workshop Tycoon</span><span class="nav-badge emerald">Live</span></a></li>' +
                   '<li><a class="nav-link" href="games.html#island-towers"><span>Island Towers</span><span class="nav-badge emerald">Live</span></a></li>' +
                 '</ul>' +
               '</div>' +
